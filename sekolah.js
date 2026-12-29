@@ -5,5 +5,5 @@
      3. alamat : alamat aplikasi sekolah, berakhiran /exec
    Jangan menghapus tanda kutip dan tanda koma. */
 var SEKOLAH = [
-  { kode: 'smpn1kenduruan', nama: 'UPT SMPN 1 Kenduruan', alamat: 'https://script.google.com/macros/s/AKfycbzJxu8kB825u1LnTp8aF5Q4OQEy3Ppx3YOFerKNV4GG51aLKc25BdPOCxmW2cUE3Wd1/exec' }
+  { kode: 'smpn1kenduruan', nama: 'UPT SMPN 1 Kenduruan', alamat: 'https://script.google.com/macros/s/AKfycbxT-JXwTFQDurd9jURVCJY2vGXWWxq2grYWQ-tyuSk3-aSnRznWDP7aSMyTLyc4kuGcrA/exec' }
 ];
